@@ -1,2 +1,3 @@
 def relu(z: float) -> float:
-	return max(0, z)
+    # Your code here
+    return z if z > 0 else 0
