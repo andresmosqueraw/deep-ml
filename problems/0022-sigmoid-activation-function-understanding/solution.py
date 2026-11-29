@@ -1,5 +1,12 @@
-import math
+import torch
 
 def sigmoid(z: float) -> float:
-    result = 1 / (1+math.exp(-z))
-    return result
+    """
+    Compute the sigmoid activation function.
+    Input:
+      - z: float or torch scalar tensor
+    Returns:
+      - sigmoid(z) as Python float rounded to 4 decimals.
+    """
+    # Your implementation here
+    return float(torch.sigmoid(torch.tensor(z)))
