@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:35:21.762Z",
+  "generated_at": "2026-11-29T12:37:05.291Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -258,9 +258,9 @@
       "url": "https://www.deep-ml.com/problems/44",
       "path": "problems/0044-leaky-relu-activation-function",
       "first_solved_at": "2026-08-09T03:14:26.829Z",
-      "last_pushed_at": "2026-09-30T15:23:54.388Z",
+      "last_pushed_at": "2026-11-29T12:37:04.543Z",
       "language": "python",
-      "lines": 5
+      "lines": 4
     },
     "problem:134": {
       "kind": "problem",
