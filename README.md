@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**70** solved · 60 problems · 0 labs · 10 math
+**70** solved · 60 problems · 0 labs · 10 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 

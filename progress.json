@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:26:56.480Z",
+  "generated_at": "2026-12-01T21:11:57.277Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -835,9 +835,9 @@
       "url": "https://www.deep-ml.com/problems/114",
       "path": "problems/0114-implement-global-average-pooling",
       "first_solved_at": "2026-10-01T16:42:11.202Z",
-      "last_pushed_at": "2026-11-29T21:26:55.966Z",
+      "last_pushed_at": "2026-12-01T21:11:56.704Z",
       "language": "python",
-      "lines": 5
+      "lines": 4
     },
     "problem:1": {
       "kind": "problem",
