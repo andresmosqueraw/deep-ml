@@ -1,13 +1,4 @@
-import torch
+import numpy as np
 
-def global_avg_pool(x: torch.Tensor) -> torch.Tensor:
-    """
-    Performs Global Average Pooling on a 3D tensor representing feature maps.
-    
-    Args:
-        x: Input tensor of shape (height, width, channels)
-    
-    Returns:
-        1D tensor of shape (channels,) with average values per channel
-    """
-    return torch.mean(x, axis=(0,1))
+def global_avg_pool(x: np.ndarray) -> np.ndarray:
+    return np.mean(x, axis=(0,1))
