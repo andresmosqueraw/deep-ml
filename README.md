@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**77** solved · 60 problems · 0 labs · 10 math · 7 intuition
+**78** solved · 60 problems · 0 labs · 10 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -97,6 +97,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Did it see the ear?](https://www.deep-ml.com/intuition/did-it-see-the-ear) | easy | 2026-12-02 | [solution](intuition/did-it-see-the-ear-did-it-see-the-ear) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-01 | [solution](intuition/fair-share-fair-share) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-02 | [solution](intuition/grade-calculator-grade-calculator) |
+| [Grading its own homework](https://www.deep-ml.com/intuition/grading-its-own-homework) | easy | 2026-12-02 | [solution](intuition/grading-its-own-homework-grading-its-own-homework) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-01 | [solution](intuition/match-score-match-score) |
 | [Same rule everywhere](https://www.deep-ml.com/intuition/same-rule-everywhere) | easy | 2026-12-02 | [solution](intuition/same-rule-everywhere-same-rule-everywhere) |
 
