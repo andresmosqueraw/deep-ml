@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:04:24.275Z",
+  "generated_at": "2026-12-12T22:30:04.930Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -1059,6 +1059,19 @@
       "last_pushed_at": "2026-12-12T22:04:23.606Z",
       "language": "python",
       "lines": 12
+    },
+    "intuition:too-big-for-the-computer": {
+      "kind": "intuition",
+      "id": "too-big-for-the-computer",
+      "title": "Too big for the computer",
+      "difficulty": "easy",
+      "category": "Probabilities from scores",
+      "url": "https://www.deep-ml.com/intuition/too-big-for-the-computer",
+      "path": "intuition/too-big-for-the-computer-too-big-for-the-computer",
+      "first_solved_at": "2026-12-12T22:30:04.327Z",
+      "last_pushed_at": "2026-12-12T22:30:04.327Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
