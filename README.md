@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**89** solved · 61 problems · 0 labs · 10 math · 18 intuition
+**90** solved · 61 problems · 0 labs · 10 math · 19 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -111,6 +111,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Too big for the computer](https://www.deep-ml.com/intuition/too-big-for-the-computer) | easy | 2026-12-12 | [solution](intuition/too-big-for-the-computer-too-big-for-the-computer) |
 | [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-15 | [solution](intuition/who-did-better-who-did-better) |
 | [Who’s to blame](https://www.deep-ml.com/intuition/whos-to-blame) | easy | 2026-12-12 | [solution](intuition/whos-to-blame-who-s-to-blame) |
+| [Yes or no chances](https://www.deep-ml.com/intuition/yes-or-no) | easy | 2026-12-15 | [solution](intuition/yes-or-no-yes-or-no-chances) |
 
 ---
 
