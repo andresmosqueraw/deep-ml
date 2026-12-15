@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:05:11.890Z",
+  "generated_at": "2026-12-15T20:14:13.437Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -1174,6 +1174,19 @@
       "path": "math/0195-lattices-of-partial-information-order-meet-join-and-the-grid-powerset-lattice",
       "first_solved_at": "2026-12-15T18:02:21.880Z",
       "last_pushed_at": "2026-12-15T20:05:11.173Z"
+    },
+    "intuition:walk-downhill": {
+      "kind": "intuition",
+      "id": "walk-downhill",
+      "title": "Walk downhill",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/walk-downhill",
+      "path": "intuition/walk-downhill-walk-downhill",
+      "first_solved_at": "2026-12-15T20:14:12.770Z",
+      "last_pushed_at": "2026-12-15T20:14:12.770Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
