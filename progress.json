@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:09:10.976Z",
+  "generated_at": "2026-12-15T18:02:22.554Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -1163,6 +1163,17 @@
       "last_pushed_at": "2026-12-15T17:09:10.036Z",
       "language": "python",
       "lines": 11
+    },
+    "math:195": {
+      "kind": "math",
+      "id": "195",
+      "title": "Lattices of Partial Information: Order, Meet, Join and the Grid Powerset Lattice",
+      "difficulty": "easy",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/195",
+      "path": "math/0195-lattices-of-partial-information-order-meet-join-and-the-grid-powerset-lattice",
+      "first_solved_at": "2026-12-15T18:02:21.880Z",
+      "last_pushed_at": "2026-12-15T18:02:21.880Z"
     }
   }
 }
