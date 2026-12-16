@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:14:13.437Z",
+  "generated_at": "2026-12-16T00:33:51.434Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -197,9 +197,9 @@
       "url": "https://www.deep-ml.com/problems/121",
       "path": "problems/0121-vector-element-wise-sum",
       "first_solved_at": "2026-08-08T16:32:04.953Z",
-      "last_pushed_at": "2026-08-08T16:32:04.953Z",
+      "last_pushed_at": "2026-12-16T00:33:50.723Z",
       "language": "python",
-      "lines": 11
+      "lines": 5
     },
     "math:18": {
       "kind": "math",
