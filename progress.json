@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:18:34.355Z",
+  "generated_at": "2026-12-16T20:23:39.004Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -744,9 +744,9 @@
       "url": "https://www.deep-ml.com/problems/35",
       "path": "problems/0035-convert-vector-to-diagonal-matrix",
       "first_solved_at": "2026-08-23T17:33:16.236Z",
-      "last_pushed_at": "2026-10-02T16:40:18.299Z",
+      "last_pushed_at": "2026-12-16T20:23:38.344Z",
       "language": "python",
-      "lines": 10
+      "lines": 8
     },
     "problem:46": {
       "kind": "problem",
