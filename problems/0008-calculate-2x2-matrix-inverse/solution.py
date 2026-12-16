@@ -1,3 +1,4 @@
+import numpy as np
 def inverse_2x2(matrix: list[list[float]]) -> list[list[float]] | None:
     """
     Calculate the inverse of a 2x2 matrix.
@@ -11,8 +12,7 @@ def inverse_2x2(matrix: list[list[float]]) -> list[list[float]] | None:
     """
     # Your code here
     a, b, c, d = matrix[0][0], matrix[0][1], matrix[1][0], matrix[1][1]
-    determinant = a*d - b*c
-    if determinant == 0:
+    det = a*d - b*c
+    if det == 0:
         return None
-    coef = 1/determinant
-    return [[d*coef, -b*coef], [-c*coef, a*coef]]
+    return np.asarray([[d, -b], [-c, a]]) * (1/det)
