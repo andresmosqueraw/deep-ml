@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:50:30.506Z",
+  "generated_at": "2026-12-16T23:56:53.327Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -1304,6 +1304,19 @@
       "last_pushed_at": "2026-12-16T23:50:29.669Z",
       "language": "python",
       "lines": 9
+    },
+    "problem:1277": {
+      "kind": "problem",
+      "id": "1277",
+      "title": "Tensor Puzzle: Circular Roll by One",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1277",
+      "path": "problems/1277-tensor-puzzle-circular-roll-by-one",
+      "first_solved_at": "2026-12-16T23:56:51.920Z",
+      "last_pushed_at": "2026-12-16T23:56:51.920Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
