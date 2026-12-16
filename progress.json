@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:35:07.904Z",
+  "generated_at": "2026-12-16T20:45:22.778Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -1200,6 +1200,19 @@
       "last_pushed_at": "2026-12-16T19:54:06.280Z",
       "language": "python",
       "lines": 9
+    },
+    "problem:985": {
+      "kind": "problem",
+      "id": "985",
+      "title": "Row-Normalize a Count Matrix to Probabilities",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/985",
+      "path": "problems/0985-row-normalize-a-count-matrix-to-probabilities",
+      "first_solved_at": "2026-12-16T20:45:21.972Z",
+      "last_pushed_at": "2026-12-16T20:45:21.972Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
