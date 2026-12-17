@@ -8,7 +8,9 @@ def build_vocab(tokens):
     Returns:
         Dict mapping each unique token (sorted) to a unique integer ID starting from 0.
     """
-    result = {}
-    for i, w in enumerate(sorted(set(tokens))):
-        result[w] = i
-    return result
+    res = {}
+    tokens_ordered = list(set(tokens))
+    tokens_ordered.sort()
+    for i, t in enumerate(tokens_ordered):
+        res[t] = i
+    return res
