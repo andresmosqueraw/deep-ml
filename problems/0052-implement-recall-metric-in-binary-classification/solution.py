@@ -11,9 +11,17 @@ def recall(y_true, y_pred):
     Returns:
         Recall value as a float
     """
-    TP = np.sum((y_true == 1) & (y_pred == 1))
-    FN = np.sum((y_true == 1) & (y_pred == 0))
-    if TP + FN > 0:
-        return TP / (TP+FN)
+    # Your code here
+    n = y_true.shape[0]
+    TP = np.zeros(n)
+    FN = np.zeros(n)
+    for i in range(n):
+        if y_true[i] == 1:
+            if y_pred[i] == 1:
+                TP[i] = 1
+            else:
+                FN[i] = 1
+    
+    return np.sum(TP) / (np.sum(TP) + np.sum(FN))
+        
 
-    return 0.0
