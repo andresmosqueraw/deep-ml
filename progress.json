@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:37:44.254Z",
+  "generated_at": "2026-12-17T23:49:26.224Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -1395,6 +1395,19 @@
       "last_pushed_at": "2026-12-17T22:53:32.271Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:954": {
+      "kind": "problem",
+      "id": "954",
+      "title": "Construct Next-Token Prediction Targets",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/954",
+      "path": "problems/0954-construct-next-token-prediction-targets",
+      "first_solved_at": "2026-12-17T23:49:25.421Z",
+      "last_pushed_at": "2026-12-17T23:49:25.421Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
