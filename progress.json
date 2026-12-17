@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:09:39.844Z",
+  "generated_at": "2026-12-17T21:18:54.790Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -1366,9 +1366,9 @@
       "url": "https://www.deep-ml.com/problems/1286",
       "path": "problems/1286-tensor-puzzle-heaviside-step-with-zero-value",
       "first_solved_at": "2026-12-17T21:09:39.240Z",
-      "last_pushed_at": "2026-12-17T21:09:39.240Z",
+      "last_pushed_at": "2026-12-17T21:18:53.902Z",
       "language": "python",
-      "lines": 13
+      "lines": 7
     }
   }
 }
