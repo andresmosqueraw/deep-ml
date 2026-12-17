@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:48:22.470Z",
+  "generated_at": "2026-12-17T21:50:20.382Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -577,9 +577,9 @@
       "url": "https://www.deep-ml.com/problems/36",
       "path": "problems/0036-calculate-accuracy-score",
       "first_solved_at": "2026-08-20T12:53:20.902Z",
-      "last_pushed_at": "2026-12-17T21:48:21.709Z",
+      "last_pushed_at": "2026-12-17T21:50:19.767Z",
       "language": "python",
-      "lines": 6
+      "lines": 5
     },
     "problem:75": {
       "kind": "problem",
