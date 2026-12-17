@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:11:53.614Z",
+  "generated_at": "2026-12-17T22:13:44.641Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -757,9 +757,9 @@
       "url": "https://www.deep-ml.com/problems/46",
       "path": "problems/0046-implement-precision-metric",
       "first_solved_at": "2026-08-23T17:53:21.650Z",
-      "last_pushed_at": "2026-10-02T16:43:11.304Z",
+      "last_pushed_at": "2026-12-17T22:13:43.985Z",
       "language": "python",
-      "lines": 7
+      "lines": 10
     },
     "problem:112": {
       "kind": "problem",
