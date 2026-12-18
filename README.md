@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**113** solved · 77 problems · 0 labs · 11 math · 25 intuition
+**114** solved · 77 problems · 0 labs · 11 math · 26 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -130,6 +130,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Scores into chances](https://www.deep-ml.com/intuition/scores-into-chances) | easy | 2026-12-12 | [solution](intuition/scores-into-chances-scores-into-chances) |
 | [Shared interests](https://www.deep-ml.com/intuition/shared-interests) | easy | 2026-12-15 | [solution](intuition/shared-interests-shared-interests) |
 | [Stacking straight lines](https://www.deep-ml.com/intuition/stacking-straight-lines) | easy | 2026-12-15 | [solution](intuition/stacking-straight-lines-stacking-straight-lines) |
+| [Switch or stay?](https://www.deep-ml.com/intuition/switch-or-stay) | easy | 2026-12-18 | [solution](intuition/switch-or-stay-switch-or-stay) |
 | [Too big for the computer](https://www.deep-ml.com/intuition/too-big-for-the-computer) | easy | 2026-12-12 | [solution](intuition/too-big-for-the-computer-too-big-for-the-computer) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-15 | [solution](intuition/walk-downhill-walk-downhill) |
 | [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-15 | [solution](intuition/who-did-better-who-did-better) |
