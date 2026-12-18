@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:49:26.224Z",
+  "generated_at": "2026-12-18T00:10:18.821Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -1408,6 +1408,19 @@
       "last_pushed_at": "2026-12-17T23:49:25.421Z",
       "language": "python",
       "lines": 16
+    },
+    "problem:1036": {
+      "kind": "problem",
+      "id": "1036",
+      "title": "Trim Input Tokens to Fit Model Context Window",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1036",
+      "path": "problems/1036-trim-input-tokens-to-fit-model-context-window",
+      "first_solved_at": "2026-12-18T00:10:17.504Z",
+      "last_pushed_at": "2026-12-18T00:10:17.504Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }
