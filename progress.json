@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:22:36.273Z",
+  "generated_at": "2026-12-18T22:30:53.213Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -80,9 +80,9 @@
       "url": "https://www.deep-ml.com/problems/22",
       "path": "problems/0022-sigmoid-activation-function-understanding",
       "first_solved_at": "2026-08-05T23:34:59.596Z",
-      "last_pushed_at": "2026-12-18T21:47:38.854Z",
+      "last_pushed_at": "2026-12-18T22:30:52.501Z",
       "language": "python",
-      "lines": 6
+      "lines": 13
     },
     "problem:23": {
       "kind": "problem",
