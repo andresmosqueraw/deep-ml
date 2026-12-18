@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**111** solved · 77 problems · 0 labs · 11 math · 23 intuition
+**112** solved · 77 problems · 0 labs · 11 math · 24 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -114,6 +114,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Big team, small bill](https://www.deep-ml.com/intuition/big-team-small-bill) | easy | 2026-12-17 | [solution](intuition/big-team-small-bill-big-team-small-bill) |
 | [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-12 | [solution](intuition/both-lights-green-both-lights-green) |
 | [Colors into numbers](https://www.deep-ml.com/intuition/colors-into-numbers) | easy | 2026-12-01 | [solution](intuition/colors-into-numbers-colors-into-numbers) |
+| [Darts at a square](https://www.deep-ml.com/intuition/darts-at-a-square) | easy | 2026-12-18 | [solution](intuition/darts-at-a-square-darts-at-a-square) |
 | [Did it see the ear?](https://www.deep-ml.com/intuition/did-it-see-the-ear) | easy | 2026-12-02 | [solution](intuition/did-it-see-the-ear-did-it-see-the-ear) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-01 | [solution](intuition/fair-share-fair-share) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-02 | [solution](intuition/grade-calculator-grade-calculator) |
