@@ -1,7 +1,6 @@
-import numpy as np
 def calculate_matrix_mean(matrix: list[list[float]], mode: str) -> list[float]:
-    if mode == 'row':
-        return np.mean(matrix, axis=1)
-    elif mode == 'column':
-        return np.mean(matrix, axis=0)
+    if mode == "column":
+        return [sum(col) / len(col) for col in zip(*matrix)]
+    elif mode == "row":
+        return [sum(row) / len(row) for row in matrix]
     return means
