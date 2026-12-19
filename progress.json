@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:42:29.453Z",
+  "generated_at": "2026-12-19T19:55:29.955Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -310,9 +310,9 @@
       "url": "https://www.deep-ml.com/problems/71",
       "path": "problems/0071-calculate-root-mean-square-error-rmse",
       "first_solved_at": "2026-08-13T19:32:09.972Z",
-      "last_pushed_at": "2026-10-01T17:34:32.988Z",
+      "last_pushed_at": "2026-12-19T19:55:29.200Z",
       "language": "python",
-      "lines": 9
+      "lines": 12
     },
     "problem:217": {
       "kind": "problem",
