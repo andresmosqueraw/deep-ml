@@ -10,11 +10,4 @@ def label_encode_ordinal(values: list, order: list) -> list:
         List of integers representing the encoded values
     """
     order_dict = {v: i for i, v in enumerate(order)}
-
-    result = []
-    for v in values:
-        if v in order:
-            result.append(order_dict[v])
-        else:
-            result.append(-1)
-    return result
+    return [order_dict.get(v, -1) for v in values]

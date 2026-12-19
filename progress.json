@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:11:42.569Z",
+  "generated_at": "2026-12-19T16:13:58.649Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -783,9 +783,9 @@
       "url": "https://www.deep-ml.com/problems/356",
       "path": "problems/0356-label-encoding-for-ordinal-variables",
       "first_solved_at": "2026-08-24T01:10:15.723Z",
-      "last_pushed_at": "2026-12-19T16:11:41.753Z",
+      "last_pushed_at": "2026-12-19T16:13:57.619Z",
       "language": "python",
-      "lines": 20
+      "lines": 13
     },
     "problem:41": {
       "kind": "problem",
