@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:57:20.184Z",
+  "generated_at": "2026-12-19T13:09:50.816Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -1173,7 +1173,7 @@
       "url": "https://www.deep-ml.com/math-problems/195",
       "path": "math/0195-lattices-of-partial-information-order-meet-join-and-the-grid-powerset-lattice",
       "first_solved_at": "2026-12-15T18:02:21.880Z",
-      "last_pushed_at": "2026-12-15T20:05:11.173Z"
+      "last_pushed_at": "2026-12-19T13:09:50.257Z"
     },
     "intuition:walk-downhill": {
       "kind": "intuition",
