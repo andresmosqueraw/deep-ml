@@ -3,5 +3,7 @@ import numpy as np
 def roll(a: np.ndarray) -> np.ndarray:
     """Circular left shift by one."""
     # Your code here
-    n = len(a)
-    return a[(np.arange(n) + 1) % n]
+    out = a.copy()
+    out[:-1] = a[1:]
+    out[-1] = a[0]
+    return out
