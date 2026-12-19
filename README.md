@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**116** solved · 77 problems · 0 labs · 11 math · 28 intuition
+**117** solved · 77 problems · 0 labs · 11 math · 29 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -110,6 +110,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [A reward now or later](https://www.deep-ml.com/intuition/reward-now-or-later) | easy | 2026-12-19 | [solution](intuition/reward-now-or-later-a-reward-now-or-later) |
 | [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-12-02 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
 | [Big team, small bill](https://www.deep-ml.com/intuition/big-team-small-bill) | easy | 2026-12-17 | [solution](intuition/big-team-small-bill-big-team-small-bill) |
 | [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-12 | [solution](intuition/both-lights-green-both-lights-green) |
